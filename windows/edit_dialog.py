@@ -77,7 +77,9 @@ class EditDialog(QDialog, Ui_EditDialog):
         app_state.dictionaries_storage.proxy.process_filter()
 
     def change_api(self):
-        config.set_value('api', 'engine', self.cb_api.currentText())
+        engine = self.cb_api.currentText()
+        if engine:
+            config.set_value('api', 'engine', engine)
 
     @Slot(QObject)
     def selection_change(self, sender):
@@ -105,11 +107,14 @@ class EditDialog(QDialog, Ui_EditDialog):
 
         self.txt_comment.setText(item.comment)
 
-        engine = config.value('api', 'engine')
+        engine = config.value('api', 'engine') or 'Gemini'
+        self.cb_api.blockSignals(True)
         self.cb_api.clear()
         self.cb_api.addItems(translator.engines)
         engine_index = self.cb_api.findText(engine)
         self.cb_api.setCurrentIndex(engine_index if engine_index >= 0 else 0)
+        self.cb_api.blockSignals(False)
+        config.set_value('api', 'engine', self.cb_api.currentText())
 
         if item.source_old:
             self.txt_original_diff.setPlainText(text_to_edit(item.source_old))

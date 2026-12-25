@@ -363,8 +363,8 @@ Errors:
       <translation>Twój limit został przekroczony!</translation>
     </string>
     <string>
-      <source>There was a temporary problem with the DeepL Service.</source>
-      <translation>Wystąpił tymczasowy problem z serwisem DeepL.</translation>
+      <source>There was a temporary problem with the Gemini Service.</source>
+      <translation>Wystąpił tymczasowy problem z serwisem Gemini.</translation>
     </string>
   </context>
   <context name="OptionsDialog">
@@ -449,8 +449,8 @@ Errors:
       <translation>SŁOWNIK</translation>
     </string>
     <string>
-      <source>DeepL API key</source>
-      <translation>Klucz DeepL API</translation>
+      <source>Gemini API key</source>
+      <translation>Klucz Gemini API</translation>
     </string>
     <string>
       <source>Language</source>

@@ -430,8 +430,8 @@ Errors:
       <translation>Словники</translation>
     </string>
     <string>
-      <source>DeepL API key</source>
-      <translation>DeepL АРІ ключ</translation>
+      <source>Gemini API key</source>
+      <translation>Gemini АРІ ключ</translation>
     </string>
     <string>
       <source>Language</source>
@@ -476,8 +476,8 @@ Errors:
       <translation>Перевищена квота!</translation>
     </string>
     <string>
-      <source>There was a temporary problem with the DeepL Service.</source>
-      <translation>DeepL сервіс тимчасово не працює або виникли тимчасові труднощі. Спробуйте знову..</translation>
+      <source>There was a temporary problem with the Gemini Service.</source>
+      <translation>Gemini сервіс тимчасово не працює або виникли тимчасові труднощі. Спробуйте знову..</translation>
     </string>
   </context>
   <context name="ReplaceDialog">

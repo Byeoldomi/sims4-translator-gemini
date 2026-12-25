@@ -363,8 +363,8 @@ Errors:
       <translation>Deine Quote wurde überschritten!</translation>
     </string>
     <string>
-      <source>There was a temporary problem with the DeepL Service.</source>
-      <translation>Es gab ein vorübergehendes Problem mit dem DeepL Service.</translation>
+      <source>There was a temporary problem with the Gemini Service.</source>
+      <translation>Es gab ein vorübergehendes Problem mit dem Gemini Service.</translation>
     </string>
   </context>
   <context name="OptionsDialog">
@@ -449,8 +449,8 @@ Errors:
       <translation>Wörterbücher</translation>
     </string>
     <string>
-      <source>DeepL API key</source>
-      <translation>DeepL API-Schlüssel</translation>
+      <source>Gemini API key</source>
+      <translation>Gemini API-Schlüssel</translation>
     </string>
     <string>
       <source>Language</source>

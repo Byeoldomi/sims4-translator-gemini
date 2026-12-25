@@ -366,8 +366,8 @@ Fejl:
       <translation>Din kvote er nået!</translation>
     </string>
     <string>
-      <source>There was a temporary problem with the DeepL Service.</source>
-      <translation>Der var et midlertidigt problem med DeepL Service</translation>
+      <source>There was a temporary problem with the Gemini Service.</source>
+      <translation>Der var et midlertidigt problem med Gemini Service</translation>
     </string>
   </context>
   <context name="OptionsDialog">
@@ -452,8 +452,8 @@ Fejl:
       <translation>Ordbøger</translation>
     </string>
     <string>
-      <source>DeepL API key</source>
-      <translation>DeepL API nøgle</translation>
+      <source>Gemini API key</source>
+      <translation>Gemini API nøgle</translation>
     </string>
     <string>
       <source>Language</source>

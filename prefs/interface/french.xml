@@ -366,8 +366,8 @@ Erreurs :
       <translation>Votre quota a été dépassé !</translation>
     </string>
     <string>
-      <source>There was a temporary problem with the DeepL Service.</source>
-      <translation>Il y a eu un problème temporaire avec le service DeepL.</translation>
+      <source>There was a temporary problem with the Gemini Service.</source>
+      <translation>Il y a eu un problème temporaire avec le service Gemini.</translation>
     </string>
   </context>
   <context name="OptionsDialog">
@@ -452,8 +452,8 @@ Erreurs :
       <translation>Dictionnaires</translation>
     </string>
     <string>
-      <source>DeepL API key</source>
-      <translation>Clé API DeepL</translation>
+      <source>Gemini API key</source>
+      <translation>Clé API Gemini</translation>
     </string>
     <string>
       <source>Language</source>

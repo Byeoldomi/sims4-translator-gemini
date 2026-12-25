@@ -186,7 +186,7 @@ class OptionsDialog(QDialog, Ui_OptionsDialog):
         self.cb_strong.clicked.connect(self.checkbox_click)
 
         self.txt_path.setText(config.value('dictionaries', 'gamepath'))
-        self.txt_deepl_key.setText(config.value('api', 'deepl_key'))
+        self.txt_gemini_key.setText(config.value('api', 'gemini_key') or '')
 
         self.cb_language.currentIndexChanged.connect(self.interface_change)
         self.cb_theme.currentIndexChanged.connect(self.theme_change)
@@ -196,7 +196,7 @@ class OptionsDialog(QDialog, Ui_OptionsDialog):
         self.txt_path.textChanged.connect(self.change_path)
         self.btn_path.clicked.connect(self.select_path)
 
-        self.txt_deepl_key.textChanged.connect(self.change_deepl_key)
+        self.txt_gemini_key.textChanged.connect(self.change_gemini_key)
 
         self.btn_build.clicked.connect(self.build_click)
 
@@ -243,7 +243,7 @@ class OptionsDialog(QDialog, Ui_OptionsDialog):
         self.btn_build.setText(interface.text('OptionsDialog', 'Build dictionaries'))
         self.tabs.setTabText(self.tabs.indexOf(self.tab_general), interface.text('OptionsDialog', 'General'))
         self.tabs.setTabText(self.tabs.indexOf(self.tab_dictionaries), interface.text('OptionsDialog', 'Dictionaries'))
-        self.gb_deepl.setTitle(interface.text('OptionsDialog', 'DeepL API key'))
+        self.gb_gemini.setTitle(interface.text('OptionsDialog', 'Gemini API key'))
 
         self.lbl_language.setText(interface.text('OptionsDialog', 'Language'))
         self.lbl_theme.setText(interface.text('OptionsDialog', 'Theme'))
@@ -288,8 +288,8 @@ class OptionsDialog(QDialog, Ui_OptionsDialog):
 
         self.tableview.setModel(self.model)
 
-    def change_deepl_key(self):
-        config.set_value('api', 'deepl_key', self.txt_deepl_key.text())
+    def change_gemini_key(self):
+        config.set_value('api', 'gemini_key', self.txt_gemini_key.text().strip())
 
     def change_path(self):
         config.set_value('dictionaries', 'gamepath', self.txt_path.text())

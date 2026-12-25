@@ -367,7 +367,7 @@ Errors:
       <translation />
     </string>
     <string>
-      <source>There was a temporary problem with the DeepL Service.</source>
+      <source>There was a temporary problem with the Gemini Service.</source>
       <translation />
     </string>
   </context>
@@ -453,7 +453,7 @@ Errors:
       <translation />
     </string>
     <string>
-      <source>DeepL API key</source>
+      <source>Gemini API key</source>
       <translation />
     </string>
     <string>
