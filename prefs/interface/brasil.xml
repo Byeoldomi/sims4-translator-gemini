@@ -361,7 +361,7 @@
       <translation>Sua cota foi excedida!</translation>
     </string>
     <string>
-      <source>There was a temporary problem with the DeepL Service.</source>
+      <source>There was a temporary problem with the Gemini Service.</source>
       <translation>Houve um problema temporário com o Deep Service.</translation>
     </string>
   </context>
@@ -447,8 +447,8 @@
       <translation>Dicionários</translation>                                                                                                                                             Dicionários  translation>
     </string>
     <string>
-      <source>DeepL API key</source>
-      <translation>Chave de API DeepL</translation>
+      <source>Gemini API key</source>
+      <translation>Chave de API Gemini</translation>
     </string>
     <string>
       <source>Language</source>

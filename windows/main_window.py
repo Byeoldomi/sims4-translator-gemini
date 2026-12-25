@@ -508,7 +508,7 @@ class MainWindow(QMainWindow, Ui_MainWindow):
                 translated = False
 
                 while retry_count <= max_retries and not translated:
-                    response = translator.translate(config.value('api', 'engine'), item.source)
+                    response = translator.translate(config.value('api', 'engine') or 'Gemini', item.source)
 
                     if response.status_code == 200:
                         undo.wrap(item)

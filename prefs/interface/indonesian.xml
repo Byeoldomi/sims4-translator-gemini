@@ -366,8 +366,8 @@ Kesalahan:
       <translation>Kuota Anda telah terlampaui!</translation>
     </string>
     <string>
-      <source>There was a temporary problem with the DeepL Service.</source>
-      <translation>Ada masalah sementara dengan Layanan DeepL.</translation>
+      <source>There was a temporary problem with the Gemini Service.</source>
+      <translation>Ada masalah sementara dengan Layanan Gemini.</translation>
     </string>
   </context>
   <context name="OptionsDialog">
@@ -452,8 +452,8 @@ Kesalahan:
       <translation>Kamus</translation>
     </string>
     <string>
-      <source>DeepL API key</source>
-      <translation>Kunci API DeepL</translation>
+      <source>Gemini API key</source>
+      <translation>Kunci API Gemini</translation>
     </string>
     <string>
       <source>Language</source>

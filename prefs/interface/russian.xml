@@ -363,8 +363,8 @@ Errors:
       <translation>Ваш лимит исчерпан!</translation>
     </string>
     <string>
-      <source>There was a temporary problem with the DeepL Service.</source>
-      <translation>Возникла временная проблема с сервисом DeepL.</translation>
+      <source>There was a temporary problem with the Gemini Service.</source>
+      <translation>Возникла временная проблема с сервисом Gemini.</translation>
     </string>
   </context>
   <context name="OptionsDialog">
@@ -449,8 +449,8 @@ Errors:
       <translation>Словари</translation>
     </string>
     <string>
-      <source>DeepL API key</source>
-      <translation>Ключ для DeepL API</translation>
+      <source>Gemini API key</source>
+      <translation>Ключ для Gemini API</translation>
     </string>
     <string>
       <source>Language</source>

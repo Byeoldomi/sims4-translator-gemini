@@ -132,15 +132,16 @@ class Ui_OptionsDialog(object):
 
         vlayout.addWidget(self.gb_lang)
 
-        self.gb_deepl = QGroupBox(self.tab_general)
+        self.gb_gemini = QGroupBox(self.tab_general)
 
-        layout_deepl = QHBoxLayout(self.gb_deepl)
+        layout_gemini = QHBoxLayout(self.gb_gemini)
 
-        self.txt_deepl_key = QLineEdit(self.gb_deepl)
+        self.txt_gemini_key = QLineEdit(self.gb_gemini)
+        self.txt_gemini_key.setEchoMode(QLineEdit.EchoMode.Password)
 
-        layout_deepl.addWidget(self.txt_deepl_key)
+        layout_gemini.addWidget(self.txt_gemini_key)
 
-        vlayout.addWidget(self.gb_deepl)
+        vlayout.addWidget(self.gb_gemini)
 
         vlayout.addStretch()
 

@@ -363,8 +363,8 @@ Errors:
       <translation>¡Has excedido la cuota de uso!</translation>
     </string>
     <string>
-      <source>There was a temporary problem with the DeepL Service.</source>
-      <translation>Parece que hay un problema temporal con el servicio de DeepL.</translation>
+      <source>There was a temporary problem with the Gemini Service.</source>
+      <translation>Parece que hay un problema temporal con el servicio de Gemini.</translation>
     </string>
   </context>
   <context name="OptionsDialog">
@@ -449,8 +449,8 @@ Errors:
       <translation>Diccionarios</translation>
     </string>
     <string>
-      <source>DeepL API key</source>
-      <translation>Clave API de DeepL</translation>
+      <source>Gemini API key</source>
+      <translation>Clave API de Gemini</translation>
     </string>
     <string>
       <source>Language</source>

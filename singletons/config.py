@@ -63,8 +63,8 @@ class ConfigManager:
             'destination': 'RUS_RU'
         },
         'api': {
-            'engine': '',
-            'deepl_key': ''
+            'engine': 'Gemini',
+            'gemini_key': ''
         },
         'view': {
             'id': True,
@@ -121,7 +121,12 @@ class ConfigManager:
             section_name = section.tag
             for option in section:
                 option_name = option.tag
+                if section_name == 'api' and option_name == 'deepl_key':
+                    continue
                 option_value = self.__convert_value(option.text)
+                if section_name == 'api' and option_name == 'engine':
+                    if not option_value or str(option_value).lower() in ('google', 'deepl'):
+                        option_value = 'Gemini'
                 if section_name not in self.__config:
                     self.__config[section_name] = {}
                 self.__config[section_name][option_name] = option_value

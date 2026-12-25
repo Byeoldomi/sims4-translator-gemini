@@ -149,11 +149,15 @@ class TranslateDialog(QDialog, Ui_TranslateDialog):
         self.log_box.setTitle(interface.text('TranslateDialog', 'Log'))
 
     def showEvent(self, event):
-        engine = config.value('api', 'engine')
+        engine = config.value('api', 'engine') or 'Gemini'
+        self.cb_api.blockSignals(True)
         self.cb_api.clear()
         self.cb_api.addItems(translator.engines)
         engine_index = self.cb_api.findText(engine)
         self.cb_api.setCurrentIndex(engine_index if engine_index >= 0 else 0)
+        self.cb_api.blockSignals(False)
+        config.set_value('api', 'engine', self.cb_api.currentText())
+        self.check_api()
 
     def keyPressEvent(self, event):
         if event.key() == Qt.Key.Key_Escape:
@@ -162,12 +166,14 @@ class TranslateDialog(QDialog, Ui_TranslateDialog):
             super().keyPressEvent(event)
 
     def change_api(self):
-        config.set_value('api', 'engine', self.cb_api.currentText())
+        engine = self.cb_api.currentText()
+        if engine:
+            config.set_value('api', 'engine', engine)
         self.check_api()
 
     def check_api(self):
         api = self.cb_api.currentText().lower()
-        if api == 'deepl':
+        if api == 'gemini':
             self.rb_fast.setEnabled(True)
         else:
             self.rb_fast.setEnabled(False)

@@ -363,8 +363,8 @@ Errors:
       <translation>La tua quota è stata superata!</translation>
     </string>
     <string>
-      <source>There was a temporary problem with the DeepL Service.</source>
-      <translation>Si è verificato un problema temporaneo con il servizio DeepL.</translation>
+      <source>There was a temporary problem with the Gemini Service.</source>
+      <translation>Si è verificato un problema temporaneo con il servizio Gemini.</translation>
     </string>
   </context>
   <context name="OptionsDialog">
@@ -449,8 +449,8 @@ Errors:
       <translation>Dizionari</translation>
     </string>
     <string>
-      <source>DeepL API key</source>
-      <translation>Chiave API DeepL</translation>
+      <source>Gemini API key</source>
+      <translation>Chiave API Gemini</translation>
     </string>
     <string>
       <source>Language</source>
